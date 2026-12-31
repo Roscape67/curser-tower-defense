@@ -1,1 +1,93 @@
-<!doctype html><n<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17181d"><meta name="description" content="Curser Tower Defense Value List"><title>Curser Tower Defense | Value List</title><link rel="stylesheet" href="styles.css"></head><body><header class="topbar"><a class="brand" href="#inicio"><span class="brand-mark">CTD</span><span>CURSER TOWER DEFENSE</span></a><span class="update">VALUE LIST · UPDATE 1</span></header><main id="inicio"><section class="hero"><p class="eyebrow">COMUNIDAD · TRADING</p><h1>Curser Tower Defense</h1><p class="intro">Consultá unidades y compará tus intercambios.</p><div class="hero-actions"><button class="primary" data-view="units">UNIDADES</button><button class="secondary" data-view="calc">CALC</button></div></section><nav class="tabs"><button class="tab active" data-view="units">Unidades</button><button class="tab" data-view="calc">Calculadora</button><button class="tab" data-view="about">Acerca de</button></nav><section id="units" class="view"><div class="section-heading"><div><p class="eyebrow">CATÁLOGO</p><h2>Unidades</h2></div><span class="count" id="unitCount">0 unidades cargadas</span></div><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar una unidad..."></label><div class="filters"><button class="filter active" data-filter="Todas">Todas</button><button class="filter" data-filter="Stable">Stable</button><button class="filter" data-filter="Unstable">Unstable</button><button class="filter" data-filter="Dropping">Dropping</button><button class="filter" data-filter="Rising">Rising</button></div><div id="unitGrid" class="unit-grid"></div><div class="notice"><strong>Catálogo en preparación.</strong><br>La imagen recibida contiene el roster visual, pero no incluye nombres ni valores confirmados. No inventamos precios ni demandas. Se agregarán cuando tengamos esos datos.</div><figure class="roster"><img src="assets/roster.png" alt="Imagen de referencia con unidades de Curser Tower Defense"><figcaption>Imagen de referencia del roster recibida.</figcaption></figure></section><section id="calc" class="view hidden"><div class="section-heading"><div><p class="eyebrow">TRADE CHECKER</p><h2>Calculadora W / F / L</h2></div></div><p class="muted">Ingresá el valor total de cada lado cuando tengas los valores confirmados.</p><div class="trade-grid"><article class="trade-card"><h3>Tu oferta</h3><label>Valor total<input id="yourValue" type="number" min="0" step="any" placeholder="Ej. 120"></label></article><article class="trade-card"><h3>Oferta recibida</h3><label>Valor total<input id="theirValue" type="number" min="0" step="any" placeholder="Ej. 150"></label></article></div><button id="compare" class="primary compare">COMPARAR TRADE</button><div id="result" class="result" aria-live="polite">Ingresá ambos valores para comparar.</div><p class="tiny">La calculadora compara los números que ingreses. No representa valores oficiales hasta cargar una lista verificada.</p></section><section id="about" class="view hidden"><p class="eyebrow">PROYECTO</p><h2>Sobre esta Value List</h2><p class="muted">Proyecto comunitario independiente para Curser Tower Defense. Los valores, la demanda y las tendencias deberán actualizarse con información de trades reales.</p></section></main><footer><span>CURSER TOWER DEFENSE VALUE LIST</span><span>Fan project · No oficial</span></footer><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17181d">
+  <meta name="description" content="Curser Tower Defense Value List: catálogo comunitario y calculadora de trades W/F/L.">
+  <title>Curser Tower Defense | Value List</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Curser Tower Defense, inicio">
+      <span class="brand-mark">CTD</span><span>CURSER TOWER DEFENSE</span>
+    </a>
+    <span class="update">VALUE LIST · BETA</span>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <p class="eyebrow">COMUNIDAD · TRADING</p>
+      <h1>Curser Tower Defense</h1>
+      <p class="intro">Consultá unidades y compará tus intercambios.</p>
+      <div class="hero-actions">
+        <button class="primary" data-view="units" type="button">UNIDADES</button>
+        <button class="secondary" data-view="calc" type="button">CALC</button>
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Secciones principales">
+      <button class="tab active" data-view="units" type="button">Unidades</button>
+      <button class="tab" data-view="calc" type="button">Calculadora</button>
+      <button class="tab" data-view="about" type="button">Acerca de</button>
+    </nav>
+
+    <section id="units" class="view">
+      <div class="section-heading">
+        <div><p class="eyebrow">CATÁLOGO</p><h2>Unidades</h2></div>
+        <span class="count" id="unitCount">0 unidades cargadas</span>
+      </div>
+      <label class="search">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Buscar una unidad..." autocomplete="off">
+      </label>
+      <div class="filters" aria-label="Filtrar unidades">
+        <button class="filter active" data-filter="Todas" type="button">Todas</button>
+        <button class="filter" data-filter="Stable" type="button">Stable</button>
+        <button class="filter" data-filter="Unstable" type="button">Unstable</button>
+        <button class="filter" data-filter="Dropping" type="button">Dropping</button>
+        <button class="filter" data-filter="Rising" type="button">Rising</button>
+      </div>
+      <div id="unitGrid" class="unit-grid"></div>
+      <div class="notice">
+        <strong>Versión beta.</strong><br>
+        El catálogo todavía no tiene unidades ni valores confirmados de Curser Tower Defense.
+        No usamos datos de otros juegos ni inventamos precios o demandas.
+      </div>
+    </section>
+
+    <section id="calc" class="view hidden">
+      <div class="section-heading">
+        <div><p class="eyebrow">TRADE CHECKER</p><h2>Calculadora W / F / L</h2></div>
+      </div>
+      <p class="muted">Agregá las unidades y sus valores en cada lado. Podés escribir valores manualmente.</p>
+      <div class="trade-grid">
+        <article class="trade-card">
+          <div class="trade-card-heading"><h3>Mío</h3><span class="side-total" id="mineTotal">Total: 0</span></div>
+          <div class="trade-items" id="mineItems"></div>
+          <button class="add-item" data-add="mine" type="button">＋ Agregar unidad</button>
+        </article>
+        <article class="trade-card">
+          <div class="trade-card-heading"><h3>Suyo</h3><span class="side-total" id="theirsTotal">Total: 0</span></div>
+          <div class="trade-items" id="theirsItems"></div>
+          <button class="add-item" data-add="theirs" type="button">＋ Agregar unidad</button>
+        </article>
+      </div>
+      <button id="compare" class="primary compare" type="button">COMPARAR TRADE</button>
+      <div id="result" class="result" aria-live="polite">Agregá valores en ambos lados para comparar.</div>
+      <p class="tiny">La comparación usa los valores que ingreses. F se calcula cuando la diferencia es de hasta el 5%. No representa valores oficiales.</p>
+    </section>
+
+    <section id="about" class="view hidden">
+      <p class="eyebrow">PROYECTO</p>
+      <h2>Sobre esta Value List</h2>
+      <p class="muted">Proyecto comunitario independiente para Curser Tower Defense. Los valores, la demanda y las tendencias se cargarán cuando estén confirmados mediante trades reales.</p>
+      <p class="tiny">Fan project · No oficial.</p>
+    </section>
+  </main>
+
+  <footer><span>CURSER TOWER DEFENSE VALUE LIST</span><span>Fan project · Beta</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,16 +1,22 @@
-# Curser Tower Defense Value List
+# Curser Tower Defense Value List · Beta
 
-Proyecto estático preparado para GitHub Pages.
+Proyecto estático para probar en navegador y publicar con GitHub Pages.
 
-## Publicar gratis
-1. Creá un repositorio público en GitHub, por ejemplo `curser-tower-defense`.
-2. Descomprimí este ZIP y subí todos los archivos y carpetas a la raíz del repositorio.
-3. Entrá a **Settings → Pages**.
-4. En **Build and deployment**, elegí **Deploy from a branch**.
-5. Elegí `main` y `/ (root)`, y guardá. GitHub mostrará la URL al terminar.
+## Probar localmente
+Abrí `index.html` en un navegador. No necesita instalación ni servidor.
 
-## Estado actual
-Incluye diseño adaptable, navegación, buscador/filtros preparados, calculadora W/F/L manual e imagen de roster. La imagen no incluye nombres ni valores confirmados, así que no se inventaron.
+## Publicar en GitHub Pages
+1. Subí `index.html`, `styles.css`, `app.js` y `README.md` a la raíz del repositorio.
+2. Entrá a **Settings → Pages**.
+3. En **Build and deployment**, elegí **Deploy from a branch**.
+4. Seleccioná `main` y `/(root)`, y guardá.
 
+## Incluye esta beta
+- Navegación entre Unidades, Calculadora y Acerca de.
+- Calculadora W/F/L con varias unidades por lado.
+- Suma automática y soporte para valores como `250`, `25k`, `1.5m` y `2b`.
+- Resultado Fair cuando la diferencia es de hasta el 5%.
+- Diseño adaptable a pantallas móviles.
 
-Las 13 unidades incluyen miniaturas recortadas de la captura proporcionada. Las imágenes son recortes de referencia y pueden tener baja resolución; para arte limpio se necesitan imágenes originales/exportadas del juego.
+## Pendiente
+El catálogo está vacío deliberadamente: todavía hacen falta nombres, imágenes y valores confirmados de Curser Tower Defense. No se inventan datos ni se reutilizan valores de Sorcerer Tower Defense.
