@@ -1,22 +1,41 @@
-# Curser Tower Defense Value List · Beta
+# Curser Tower Defense | Value List
 
-Proyecto estático para probar en navegador y publicar con GitHub Pages.
+Actualización beta de la calculadora de trades.
 
-## Probar localmente
-Abrí `index.html` en un navegador. No necesita instalación ni servidor.
+## Archivos
 
-## Publicar en GitHub Pages
-1. Subí `index.html`, `styles.css`, `app.js` y `README.md` a la raíz del repositorio.
-2. Entrá a **Settings → Pages**.
-3. En **Build and deployment**, elegí **Deploy from a branch**.
-4. Seleccioná `main` y `/(root)`, y guardá.
+- `index.html`: estructura de la página y ventana de selección de unidades.
+- `styles.css`: diseño adaptable a móvil y escritorio.
+- `app.js`: ofertas Mío/Suyo, selector, suma automática y resultado W/F/L.
 
-## Incluye esta beta
-- Navegación entre Unidades, Calculadora y Acerca de.
-- Calculadora W/F/L con varias unidades por lado.
-- Suma automática y soporte para valores como `250`, `25k`, `1.5m` y `2b`.
-- Resultado Fair cuando la diferencia es de hasta el 5%.
-- Diseño adaptable a pantallas móviles.
+## Cómo probar
 
-## Pendiente
-El catálogo está vacío deliberadamente: todavía hacen falta nombres, imágenes y valores confirmados de Curser Tower Defense. No se inventan datos ni se reutilizan valores de Sorcerer Tower Defense.
+1. Reemplazá `index.html`, `styles.css` y `app.js` en la raíz del repositorio de GitHub.
+2. Confirmá los cambios con **Commit changes**.
+3. Esperá a que GitHub Pages publique la actualización.
+4. Abrí la página y entrá en **Calculadora**.
+5. En cada lado, tocá **Add units**.
+6. Como todavía no se cargaron unidades reales de Curser Tower Defense, usá **Add custom unit for testing** para crear unidades temporales.
+7. Agregá unidades a ambos lados y comprobá que los totales y la diferencia cambien automáticamente.
+8. Usá **Clear** para vaciar cada oferta o la × de una unidad para quitarla individualmente.
+
+## Valores de prueba
+
+Ejemplo:
+- Your offer: 920
+- Their offer: 1,530
+- Resultado esperado: **You win**, diferencia `+610`.
+
+Se aceptan números y abreviaturas como `25k`, `1.5m` y `2b` en el formulario de unidades de prueba.
+
+## Importante
+
+- El catálogo de unidades reales está vacío intencionalmente.
+- No se agregaron nombres, imágenes, valores ni demandas inventados.
+- Las unidades personalizadas son temporales: sirven solamente para probar la calculadora y no se guardan ni se publican en el catálogo.
+- El resultado W/F/L es una comparación matemática de los valores cargados, no una recomendación oficial de trade.
+- La pestaña de favoritos está preparada visualmente; se completará cuando se incorporen las unidades y sus datos.
+
+## Publicación
+
+GitHub Pages normalmente vuelve a publicar el sitio después de confirmar el commit. Revisá la pestaña **Actions** del repositorio si la actualización tarda o falla.
